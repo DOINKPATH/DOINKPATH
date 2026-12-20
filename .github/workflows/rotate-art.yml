@@ -1,0 +1,39 @@
+name: Daily Profile Art Rotation
+
+on:
+  schedule:
+    # Runs daily at 05:00 UTC (midnight EST)
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+    inputs:
+      group_index:
+        description: "Optional group index (0-4) to preview a specific color theme"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Rotate profile artwork
+        env:
+          GROUP_INDEX: ${{ github.event.inputs.group_index }}
+        run: python3 scripts/rotate.py
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet README.md; then
+            echo "No changes to README.md"
+            exit 0
+          fi
+          git add README.md
+          git commit -m "chore: rotate daily profile artwork"
+          git push
