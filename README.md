@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/purple-cyan-tech-banner.png" alt="Orchid purple and cyan GitHub profile banner" width="100%" />
+  <img src="art/wgr-jrpg-jdm-muaythai-banner.png" alt="JRPG twilight touge JDM coupe and Muay Thai gear key art" width="100%" />
 </p>
 
 <h2 align="center">Doink LazPath · <code>DOINKPATH</code></h2>
@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  <sub>Today's color theme: <strong>Orchid Purple & Cyan</strong> — Core Infrastructure Stack (rotates daily)</sub>
+  <sub>Today's color theme: <strong>White, Gold & Red</strong> — JRPG · JDM · Muay Thai (rotates daily)</sub>
 </p>
 
 <table>
   <tr>
     <td width="64%" align="center">
-      <img src="art/purple-cyan-tech-feature.png" alt="Isometric infrastructure systems artwork" width="100%" />
+      <img src="art/wgr-jrpg-jdm-muaythai-feature.png" alt="16-bit JRPG pixel-art street garage and outdoor Muay Thai ring" width="100%" />
     </td>
     <td width="36%" align="center">
-      <img src="art/purple-cyan-tech-emblem.png" alt="Hexagonal terminal and nodes emblem" width="100%" />
+      <img src="art/wgr-jrpg-jdm-muaythai-emblem.png" alt="Ink-and-gold-leaf Muay Thai, JDM, and JRPG crest" width="100%" />
     </td>
   </tr>
 </table>
