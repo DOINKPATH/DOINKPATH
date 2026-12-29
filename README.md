@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/purple-cyan-playful-banner.png" alt="Orchid purple and cyan playful tech garage banner" width="100%" />
+  <img src="art/purple-cyan-tech-banner.png" alt="Orchid purple and cyan GitHub profile banner" width="100%" />
 </p>
 
 <h2 align="center">Doink LazPath · <code>DOINKPATH</code></h2>
@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  <sub>Today's color theme: <strong>Orchid Purple & Cyan</strong> — Playful Garage & Pipelines (rotates daily)</sub>
+  <sub>Today's color theme: <strong>Orchid Purple & Cyan</strong> — Core Infrastructure Stack (rotates daily)</sub>
 </p>
 
 <table>
   <tr>
     <td width="64%" align="center">
-      <img src="art/purple-cyan-playful-feature.png" alt="Neon racetrack infrastructure artwork" width="100%" />
+      <img src="art/purple-cyan-tech-feature.png" alt="Isometric infrastructure systems artwork" width="100%" />
     </td>
     <td width="36%" align="center">
-      <img src="art/purple-cyan-playful-emblem.png" alt="Purple and cyan pixel-art hexagonal badge" width="100%" />
+      <img src="art/purple-cyan-tech-emblem.png" alt="Hexagonal terminal and nodes emblem" width="100%" />
     </td>
   </tr>
 </table>
