@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/wgr-jrpg-jdm-muaythai-banner.png" alt="JRPG twilight touge JDM coupe and Muay Thai gear key art" width="100%" />
+  <img src="art/wgr-editorial-banner.png" alt="Japanese risograph motorsport editorial banner" width="100%" />
 </p>
 
 <h2 align="center">Doink LazPath · <code>DOINKPATH</code></h2>
@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  <sub>Today's color theme: <strong>White, Gold & Red</strong> — JRPG · JDM · Muay Thai (rotates daily)</sub>
+  <sub>Today's color theme: <strong>White, Gold & Red</strong> — Motorsport Print, Zine & Crest (rotates daily)</sub>
 </p>
 
 <table>
   <tr>
     <td width="64%" align="center">
-      <img src="art/wgr-jrpg-jdm-muaythai-feature.png" alt="16-bit JRPG pixel-art street garage and outdoor Muay Thai ring" width="100%" />
+      <img src="art/wgr-editorial-feature.png" alt="Streetwear screen-print zine collage" width="100%" />
     </td>
     <td width="36%" align="center">
-      <img src="art/wgr-jrpg-jdm-muaythai-emblem.png" alt="Ink-and-gold-leaf Muay Thai, JDM, and JRPG crest" width="100%" />
+      <img src="art/wgr-editorial-emblem.png" alt="Art Deco motorsport car-club crest" width="100%" />
     </td>
   </tr>
 </table>
