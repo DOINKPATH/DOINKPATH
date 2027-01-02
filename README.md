@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/wgr-showroom-banner.png" alt="White-forward showroom tech garage banner" width="100%" />
+  <img src="art/purple-cyan-playful-banner.png" alt="Orchid purple and cyan playful tech garage banner" width="100%" />
 </p>
 
 <h2 align="center">Doink LazPath · <code>DOINKPATH</code></h2>
@@ -8,16 +8,16 @@
 </p>
 
 <p align="center">
-  <sub>Today's color theme: <strong>White, Gold & Red</strong> — Showroom & Racetrack Infrastructure (rotates daily)</sub>
+  <sub>Today's color theme: <strong>Orchid Purple & Cyan</strong> — Playful Garage & Pipelines (rotates daily)</sub>
 </p>
 
 <table>
   <tr>
     <td width="64%" align="center">
-      <img src="art/wgr-showroom-feature.png" alt="Crimson and gold racetrack infrastructure artwork" width="100%" />
+      <img src="art/purple-cyan-playful-feature.png" alt="Neon racetrack infrastructure artwork" width="100%" />
     </td>
     <td width="36%" align="center">
-      <img src="art/wgr-showroom-emblem.png" alt="Gold and red pixel-art hexagonal emblem" width="100%" />
+      <img src="art/purple-cyan-playful-emblem.png" alt="Purple and cyan pixel-art hexagonal badge" width="100%" />
     </td>
   </tr>
 </table>
